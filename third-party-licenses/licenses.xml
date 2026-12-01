@@ -68,7 +68,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-annotations</artifactId>
-      <version>2.22</version>
+      <version>2.23</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -81,7 +81,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -94,7 +94,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -107,7 +107,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.dataformat</groupId>
       <artifactId>jackson-dataformat-yaml</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -120,7 +120,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.datatype</groupId>
       <artifactId>jackson-datatype-jdk8</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -133,7 +133,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.datatype</groupId>
       <artifactId>jackson-datatype-jsr310</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -146,7 +146,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.jakarta.rs</groupId>
       <artifactId>jackson-jakarta-rs-base</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -159,7 +159,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.jakarta.rs</groupId>
       <artifactId>jackson-jakarta-rs-json-provider</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -172,7 +172,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.jakarta.rs</groupId>
       <artifactId>jackson-jakarta-rs-yaml-provider</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -185,7 +185,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.module</groupId>
       <artifactId>jackson-module-jakarta-xmlbind-annotations</artifactId>
-      <version>2.22.3</version>
+      <version>2.23.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -350,7 +350,7 @@
     <dependency>
       <groupId>com.google.errorprone</groupId>
       <artifactId>error_prone_annotations</artifactId>
-      <version>2.50.0</version>
+      <version>2.53.0</version>
       <licenses>
         <license>
           <name>Apache 2.0</name>
@@ -362,10 +362,10 @@
     <dependency>
       <groupId>com.google.guava</groupId>
       <artifactId>failureaccess</artifactId>
-      <version>1.0.2</version>
+      <version>1.0.3</version>
       <licenses>
         <license>
-          <name>The Apache Software License, Version 2.0</name>
+          <name>Apache License, Version 2.0</name>
           <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
           <distribution>repo</distribution>
           <file>the apache software license, version 2.0 - license-2.0.txt</file>
@@ -375,7 +375,7 @@
     <dependency>
       <groupId>com.google.guava</groupId>
       <artifactId>guava</artifactId>
-      <version>33.2.1-jre</version>
+      <version>33.8.0-jre</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -401,7 +401,7 @@
     <dependency>
       <groupId>com.google.j2objc</groupId>
       <artifactId>j2objc-annotations</artifactId>
-      <version>3.0.0</version>
+      <version>3.1</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -505,7 +505,7 @@
     <dependency>
       <groupId>com.unboundid</groupId>
       <artifactId>unboundid-ldapsdk</artifactId>
-      <version>7.0.5</version>
+      <version>7.0.6</version>
       <licenses>
         <license>
           <name>Apache License, Version 2</name>
@@ -546,7 +546,7 @@
     <dependency>
       <groupId>commons-codec</groupId>
       <artifactId>commons-codec</artifactId>
-      <version>1.21.0</version>
+      <version>1.23.0</version>
       <licenses>
         <license>
           <name>Apache-2.0</name>
@@ -598,7 +598,7 @@
     <dependency>
       <groupId>de.gematik.demis</groupId>
       <artifactId>service-base</artifactId>
-      <version>3.1.1</version>
+      <version>3.2.1</version>
       <licenses>
         <license>
           <name>EUPL-1.2</name>
@@ -688,7 +688,7 @@
     <dependency>
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-commons</artifactId>
-      <version>1.17.1</version>
+      <version>1.17.3</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -701,7 +701,7 @@
     <dependency>
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-core</artifactId>
-      <version>1.17.1</version>
+      <version>1.17.3</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -714,7 +714,7 @@
     <dependency>
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-observation</artifactId>
-      <version>1.17.1</version>
+      <version>1.17.3</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -727,7 +727,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-buffer</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -739,7 +739,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-codec-base</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -751,7 +751,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-codec-dns</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -763,7 +763,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-common</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -775,7 +775,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-handler</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -787,7 +787,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-resolver</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -799,7 +799,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-resolver-dns</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -811,7 +811,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -823,7 +823,7 @@
     <dependency>
       <groupId>io.netty</groupId>
       <artifactId>netty-transport-native-unix-common</artifactId>
-      <version>4.2.17.Final</version>
+      <version>4.2.20.Final</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -835,7 +835,7 @@
     <dependency>
       <groupId>io.projectreactor</groupId>
       <artifactId>reactor-core</artifactId>
-      <version>3.8.7</version>
+      <version>3.8.9</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -981,7 +981,7 @@
     <dependency>
       <groupId>net.bytebuddy</groupId>
       <artifactId>byte-buddy</artifactId>
-      <version>1.18.11</version>
+      <version>1.18.17</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -995,7 +995,7 @@
     <dependency>
       <groupId>net.bytebuddy</groupId>
       <artifactId>byte-buddy-agent</artifactId>
-      <version>1.18.11</version>
+      <version>1.18.17</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -1065,7 +1065,7 @@
     <dependency>
       <groupId>net.minidev</groupId>
       <artifactId>accessors-smart</artifactId>
-      <version>2.6.0</version>
+      <version>2.6.1</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -1079,7 +1079,7 @@
     <dependency>
       <groupId>net.minidev</groupId>
       <artifactId>json-smart</artifactId>
-      <version>2.6.0</version>
+      <version>2.6.1</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -1132,7 +1132,7 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-lang3</artifactId>
-      <version>3.21.0</version>
+      <version>3.22.0</version>
       <licenses>
         <license>
           <name>Apache-2.0</name>
@@ -1210,7 +1210,7 @@
     <dependency>
       <groupId>org.apache.httpcomponents.client5</groupId>
       <artifactId>httpclient5</artifactId>
-      <version>5.6.4</version>
+      <version>5.6.5</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -1314,7 +1314,7 @@
     <dependency>
       <groupId>org.apache.mina</groupId>
       <artifactId>mina-core</artifactId>
-      <version>2.2.9</version>
+      <version>2.2.10</version>
       <licenses>
         <license>
           <name>Apache 2.0 License</name>
@@ -1403,7 +1403,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcpkix-jdk18on</artifactId>
-      <version>1.86</version>
+      <version>1.87</version>
       <licenses>
         <license>
           <name>Bouncy Castle Licence</name>
@@ -1416,7 +1416,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcprov-jdk18on</artifactId>
-      <version>1.86</version>
+      <version>1.87</version>
       <licenses>
         <license>
           <name>Bouncy Castle Licence</name>
@@ -1436,19 +1436,6 @@
           <url>https://www.bouncycastle.org/licence.html</url>
           <distribution>repo</distribution>
           <file>bouncy castle licence - licence.html</file>
-        </license>
-      </licenses>
-    </dependency>
-    <dependency>
-      <groupId>org.checkerframework</groupId>
-      <artifactId>checker-qual</artifactId>
-      <version>3.42.0</version>
-      <licenses>
-        <license>
-          <name>The MIT License</name>
-          <url>http://opensource.org/licenses/MIT</url>
-          <distribution>repo</distribution>
-          <file>mit - mit.html</file>
         </license>
       </licenses>
     </dependency>
@@ -1493,7 +1480,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-alpn-client</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1512,7 +1499,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-alpn-java-client</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1531,7 +1518,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-alpn-java-server</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1550,7 +1537,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-alpn-server</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1569,7 +1556,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-client</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1588,7 +1575,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-http</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1607,7 +1594,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-io</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1626,7 +1613,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-proxy</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1645,7 +1632,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-security</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1664,7 +1651,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-server</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1683,7 +1670,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-session</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1702,7 +1689,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-util</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1721,7 +1708,7 @@
     <dependency>
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-xml</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1740,7 +1727,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.compression</groupId>
       <artifactId>jetty-compression-common</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1759,7 +1746,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.compression</groupId>
       <artifactId>jetty-compression-gzip</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1778,7 +1765,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.ee</groupId>
       <artifactId>jetty-ee-webapp</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1797,7 +1784,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.ee10</groupId>
       <artifactId>jetty-ee10-servlet</artifactId>
-      <version>12.1.13</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1816,7 +1803,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.ee10</groupId>
       <artifactId>jetty-ee10-servlets</artifactId>
-      <version>12.1.13</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1835,7 +1822,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.ee10</groupId>
       <artifactId>jetty-ee10-webapp</artifactId>
-      <version>12.1.13</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1854,7 +1841,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.http2</groupId>
       <artifactId>jetty-http2-common</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1873,7 +1860,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.http2</groupId>
       <artifactId>jetty-http2-hpack</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -1892,7 +1879,7 @@
     <dependency>
       <groupId>org.eclipse.jetty.http2</groupId>
       <artifactId>jetty-http2-server</artifactId>
-      <version>12.1.12</version>
+      <version>12.1.15</version>
       <licenses>
         <license>
           <name>EPL-2.0</name>
@@ -2058,7 +2045,7 @@
     <dependency>
       <groupId>org.hibernate.validator</groupId>
       <artifactId>hibernate-validator</artifactId>
-      <version>9.1.3.Final</version>
+      <version>9.1.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2096,7 +2083,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-client</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2109,7 +2096,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-client-api</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2122,7 +2109,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-core</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2135,7 +2122,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-core-spi</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2148,7 +2135,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-jackson2-provider</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2161,7 +2148,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-jaxb-provider</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2174,7 +2161,7 @@
     <dependency>
       <groupId>org.jboss.resteasy</groupId>
       <artifactId>resteasy-multipart-provider</artifactId>
-      <version>7.0.5.Final</version>
+      <version>7.0.6.Final</version>
       <licenses>
         <license>
           <name>Apache License 2.0</name>
@@ -2340,7 +2327,7 @@
     <dependency>
       <groupId>org.keycloak</groupId>
       <artifactId>keycloak-admin-client</artifactId>
-      <version>26.0.12</version>
+      <version>26.0.13</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2353,7 +2340,7 @@
     <dependency>
       <groupId>org.keycloak</groupId>
       <artifactId>keycloak-client-common-synced</artifactId>
-      <version>26.0.12</version>
+      <version>26.0.13</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2417,7 +2404,7 @@
     <dependency>
       <groupId>org.ow2.asm</groupId>
       <artifactId>asm</artifactId>
-      <version>9.7.1</version>
+      <version>9.11.1</version>
       <licenses>
         <license>
           <name>BSD-3-Clause</name>
@@ -2429,7 +2416,7 @@
     <dependency>
       <groupId>org.projectlombok</groupId>
       <artifactId>lombok</artifactId>
-      <version>1.18.46</version>
+      <version>1.18.48</version>
       <licenses>
         <license>
           <name>The MIT License</name>
@@ -2480,7 +2467,7 @@
     <dependency>
       <groupId>org.slf4j</groupId>
       <artifactId>jul-to-slf4j</artifactId>
-      <version>2.0.18</version>
+      <version>2.0.20</version>
       <licenses>
         <license>
           <name>MIT</name>
@@ -2493,7 +2480,7 @@
     <dependency>
       <groupId>org.slf4j</groupId>
       <artifactId>slf4j-api</artifactId>
-      <version>2.0.18</version>
+      <version>2.0.20</version>
       <licenses>
         <license>
           <name>MIT</name>
@@ -2506,7 +2493,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-aop</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2519,7 +2506,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-beans</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2532,7 +2519,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-context</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2545,7 +2532,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-context-support</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2558,7 +2545,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-core</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2571,7 +2558,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-expression</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2584,7 +2571,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-messaging</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2597,7 +2584,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-oxm</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2610,7 +2597,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-test</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2623,7 +2610,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-tx</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2636,7 +2623,7 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-web</artifactId>
-      <version>7.0.9</version>
+      <version>7.0.11</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2649,7 +2636,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2661,7 +2648,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-autoconfigure</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2673,7 +2660,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-configuration-metadata</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2685,7 +2672,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-data-commons</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2697,7 +2684,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-data-ldap</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2709,7 +2696,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-data-ldap-test</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2721,7 +2708,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-data-redis</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2733,7 +2720,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-http-converter</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2745,7 +2732,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-ldap</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2757,7 +2744,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-netty</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2769,7 +2756,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-persistence</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2781,7 +2768,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-properties-migrator</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2793,7 +2780,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2805,7 +2792,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-data-ldap</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2817,7 +2804,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-data-ldap-test</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2829,7 +2816,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-data-redis</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2841,7 +2828,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-logging</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2853,7 +2840,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-test</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2865,7 +2852,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-validation</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2877,7 +2864,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-test</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2889,7 +2876,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-test-autoconfigure</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2901,7 +2888,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-transaction</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2913,7 +2900,7 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-validation</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2925,7 +2912,7 @@
     <dependency>
       <groupId>org.springframework.cloud</groupId>
       <artifactId>spring-cloud-commons</artifactId>
-      <version>5.0.3</version>
+      <version>5.0.5</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2937,7 +2924,7 @@
     <dependency>
       <groupId>org.springframework.cloud</groupId>
       <artifactId>spring-cloud-context</artifactId>
-      <version>5.0.3</version>
+      <version>5.0.5</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2949,7 +2936,7 @@
     <dependency>
       <groupId>org.springframework.cloud</groupId>
       <artifactId>spring-cloud-openfeign-core</artifactId>
-      <version>5.0.3</version>
+      <version>5.0.4</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2961,7 +2948,7 @@
     <dependency>
       <groupId>org.springframework.cloud</groupId>
       <artifactId>spring-cloud-starter</artifactId>
-      <version>5.0.3</version>
+      <version>5.0.5</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2973,7 +2960,7 @@
     <dependency>
       <groupId>org.springframework.cloud</groupId>
       <artifactId>spring-cloud-starter-openfeign</artifactId>
-      <version>5.0.3</version>
+      <version>5.0.4</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -2985,7 +2972,7 @@
     <dependency>
       <groupId>org.springframework.data</groupId>
       <artifactId>spring-data-commons</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -3011,7 +2998,7 @@
     <dependency>
       <groupId>org.springframework.data</groupId>
       <artifactId>spring-data-keyvalue</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -3037,7 +3024,7 @@
     <dependency>
       <groupId>org.springframework.data</groupId>
       <artifactId>spring-data-ldap</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -3063,7 +3050,7 @@
     <dependency>
       <groupId>org.springframework.data</groupId>
       <artifactId>spring-data-redis</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -3089,7 +3076,7 @@
     <dependency>
       <groupId>org.springframework.ldap</groupId>
       <artifactId>spring-ldap-core</artifactId>
-      <version>4.1.1</version>
+      <version>4.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -3101,7 +3088,7 @@
     <dependency>
       <groupId>org.springframework.security</groupId>
       <artifactId>spring-security-crypto</artifactId>
-      <version>7.1.1</version>
+      <version>7.1.3</version>
       <licenses>
         <license>
           <name>Apache License, Version 2.0</name>
@@ -3112,8 +3099,8 @@
     </dependency>
     <dependency>
       <groupId>org.testcontainers</groupId>
-      <artifactId>junit-jupiter</artifactId>
-      <version>1.20.3</version>
+      <artifactId>testcontainers</artifactId>
+      <version>2.0.5</version>
       <licenses>
         <license>
           <name>MIT</name>
@@ -3124,7 +3111,7 @@
     </dependency>
     <dependency>
       <groupId>org.testcontainers</groupId>
-      <artifactId>testcontainers</artifactId>
+      <artifactId>testcontainers-junit-jupiter</artifactId>
       <version>2.0.5</version>
       <licenses>
         <license>
@@ -3163,7 +3150,7 @@
     <dependency>
       <groupId>org.wiremock.integrations</groupId>
       <artifactId>wiremock-spring-boot</artifactId>
-      <version>4.4.2</version>
+      <version>4.4.3</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -3240,7 +3227,7 @@
     <dependency>
       <groupId>tools.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>3.2.3</version>
+      <version>3.3.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>
@@ -3253,7 +3240,7 @@
     <dependency>
       <groupId>tools.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>3.2.3</version>
+      <version>3.3.0</version>
       <licenses>
         <license>
           <name>The Apache Software License, Version 2.0</name>

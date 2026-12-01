@@ -96,11 +96,9 @@ Environment Variables
 {{- $envs = set $envs $key $value }}
 {{- end -}}
 {{- end -}}
-{{- if eq (lower (toString (default false .Values.customEnvVars.FEATURE_FLAG_KEYCLOAK_CUS_CLIENT))) "true" }}
+{{- end -}}
 {{- range $key, $value := .Values.feature.keycloakServiceAccount.customEnvVars -}}
 {{- $envs = set $envs $key $value }}
-{{- end -}}
-{{- end -}}
 {{- end -}}
 {{- if .Values.debug.enable -}}
 {{- $toolOptions := printf "%s %s" (get $envs "JAVA_TOOL_OPTIONS") .Values.debug.params | trim -}}
