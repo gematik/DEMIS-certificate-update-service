@@ -3,14 +3,11 @@
 {{- $dockerImage := .Values.required.image.name | required ".Values.required.image.name is required." -}}
 {{- $dockerTag := .Values.required.image.tag | default .Chart.AppVersion -}}
 {{- $certSecretName := .Values.config.secret.certs.name | required ".Values.config.secret.certs.name is required" -}}
-{{- $keycloakSecretName := .Values.config.secret.keycloak.name | required ".Values.config.secret.keycloak.name is required" -}}
-{{- $keycloakEntry := .Values.config.secret.keycloak.key | required ".Values.config.secret.keycloak.key is required" -}}
 {{- $redisSecretName := .Values.config.secret.redis.name | required ".Values.config.secret.redis.name is required" -}}
 {{- $redisEntry := .Values.config.secret.redis.key | required ".Values.config.secret.redis.key is rquired" -}}
 {{- $pvcName := .Values.config.volumeClaim.name | required ".Values.config.volumeClaim.name is required." -}}
 {{- $entrypointString := toString .Values.application.entrypoint | trimPrefix "[" | trimSuffix "]" -}}
 {{- $cmdParamsString := toString .Values.application.parameters | trimPrefix "[" | trimSuffix "]" -}}
-{{- $keycloakServiceAccountEnabled := eq (lower (toString (default false .Values.customEnvVars.FEATURE_FLAG_KEYCLOAK_CUS_CLIENT))) "true" -}}
 apiVersion: batch/v1
 kind: CronJob
 metadata:
@@ -61,21 +58,12 @@ spec:
               items:
               - key: {{ $redisEntry }}
                 path: spring/data/redis/password
-          {{- if $keycloakServiceAccountEnabled }}
           - name: keycloak-cus-client-secret-volume
             secret:
               secretName: {{ .Values.feature.keycloakServiceAccount.secret.name  | required ".Values.feature.keycloakServiceAccount.secret.name is rquired"  }}
               items:
                 - key: {{ .Values.feature.keycloakServiceAccount.secret.key  | required ".Values.feature.keycloakServiceAccount.secret.key is rquired"  }}
                   path: keycloak/clientSecret
-          {{- else }}
-          - name: keycloak-secret-volume
-            secret:
-              secretName: {{ $keycloakSecretName }}
-              items:
-                - key: {{ $keycloakEntry }}
-                  path: keycloak/password
-          {{- end }}
           {{- with .Values.imagePullSecrets }}
           imagePullSecrets:
             {{- toYaml . | nindent 12 }}
@@ -113,15 +101,9 @@ spec:
             - name: redis-secret-volume
               readOnly: true
               mountPath: "{{ include "certificate-update-service.secretMountPath" . }}/redis"
-            {{- if $keycloakServiceAccountEnabled }}
             - name: keycloak-cus-client-secret-volume
               readOnly: true
               mountPath: "{{ include "certificate-update-service.secretMountPath" . }}/keycloak-cus-client-secret"
-            {{- else }}
-            - name: keycloak-secret-volume
-              readOnly: true
-              mountPath: "{{ include "certificate-update-service.secretMountPath" . }}/keycloak"
-            {{- end }}
             # Set the Environment Variables for the container
             env:
               {{- include "certificate-update-service.env" . | nindent 14 }}

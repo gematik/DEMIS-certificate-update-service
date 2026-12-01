@@ -76,8 +76,8 @@ This project includes:
   docker-java-transport-zerodep under The Apache Software License, Version 2.0
   DTD Parser under Eclipse Distribution License - v 1.0
   Duct Tape under MIT
-  EE10 :: Servlet under Eclipse Public License - Version 2.0 or Apache Software License - Version 2.0
-  EE10 :: Utility Servlets and Filters under Eclipse Public License - Version 2.0 or Apache Software License - Version 2.0
+  EE10 :: Servlet under EPL-2.0 or Apache-2.0
+  EE10 :: Utility Servlets and Filters under EPL-2.0 or Apache-2.0
   EE10 :: WebApp under EPL-2.0 or Apache-2.0
   error-prone annotations under Apache 2.0
   Feign Core under The Apache Software License, Version 2.0
@@ -85,7 +85,6 @@ This project includes:
   Feign Forms Extension for Spring under The Apache Software License, Version 2.0
   Feign Micrometer under The Apache Software License, Version 2.0
   Feign SLF4J under The Apache Software License, Version 2.0
-  Gson under Apache-2.0
   Guava InternalFutureFailureAccess and InternalFutures under The Apache Software License, Version 2.0
   Guava ListenableFuture only under The Apache Software License, Version 2.0
   Guava: Google Core Libraries for Java under Apache License, Version 2.0
@@ -119,7 +118,6 @@ This project includes:
   Jakarta XML Binding API under Eclipse Distribution License - v 1.0
   Jandex: Core under Apache License, Version 2.0
   Java Native Access under LGPL-2.1-or-later or Apache-2.0
-  javax.inject under The Apache Software License, Version 2.0
   JAXB Core under Eclipse Distribution License - v 1.0
   JAXB JXC under Eclipse Distribution License - v 1.0
   JAXB Runtime under Eclipse Distribution License - v 1.0
@@ -147,25 +145,11 @@ This project includes:
   junit-pioneer under Eclipse Public License v2.0
   Keycloak Admin REST Client under Apache License, Version 2.0
   Keycloak Client Common Synced under Apache License, Version 2.0
-  LatencyUtils under Public Domain, per Creative Commons CC0
   Lettuce under MIT
   Log4j API to SLF4J Adapter under Apache-2.0
   Logback Classic Module under EPL-2.0 or LGPL-2.1-only
   Logback Core Module under EPL-2.0 or LGPL-2.1-only
   Logstash Logback Encoder under Apache License, Version 2.0 or MIT License
-  Maven Artifact under Apache-2.0
-  Maven Artifact Resolver API under Apache-2.0
-  Maven Artifact Resolver Connector Basic under Apache-2.0
-  Maven Artifact Resolver Implementation under Apache-2.0
-  Maven Artifact Resolver Named Locks under Apache-2.0
-  Maven Artifact Resolver Provider under Apache-2.0
-  Maven Artifact Resolver SPI under Apache-2.0
-  Maven Artifact Resolver Transport HTTP under Apache-2.0
-  Maven Artifact Resolver Utilities under Apache-2.0
-  Maven Builder Support under Apache-2.0
-  Maven Model under Apache-2.0
-  Maven Model Builder under Apache-2.0
-  Maven Repository Metadata Model under Apache-2.0
   micrometer-commons under The Apache Software License, Version 2.0
   micrometer-core under The Apache Software License, Version 2.0
   micrometer-observation under The Apache Software License, Version 2.0
@@ -185,13 +169,10 @@ This project includes:
   Non-Blocking Reactive Foundation for the JVM under Apache License, Version 2.0
   Objenesis under Apache License, Version 2.0
   org.apiguardian:apiguardian-api under The Apache License, Version 2.0
-  org.eclipse.sisu:org.eclipse.sisu.inject under Eclipse Public License, Version 2.0
   org.opentest4j:opentest4j under The Apache License, Version 2.0
   org.xmlunit:xmlunit-core under The Apache Software License, Version 2.0
   org.xmlunit:xmlunit-legacy under The BSD 3-Clause License
   org.xmlunit:xmlunit-placeholders under The Apache Software License, Version 2.0
-  Plexus Common Utilities under Apache License, Version 2.0
-  Plexus Interpolation API under Apache-2.0
   Project Lombok under The MIT License
   reactive-streams under MIT-0
   redis-authx-core under MIT
@@ -222,6 +203,7 @@ This project includes:
   Spring Data LDAP under Apache License, Version 2.0
   Spring Data Redis under Apache License, Version 2.0
   Spring Expression Language (SpEL) under Apache License, Version 2.0
+  Spring Messaging under Apache License, Version 2.0
   Spring Object/XML Marshalling under Apache License, Version 2.0
   Spring TestContext Framework under Apache License, Version 2.0
   Spring Transaction under Apache License, Version 2.0
@@ -233,13 +215,11 @@ This project includes:
   spring-boot-data-ldap under Apache License, Version 2.0
   spring-boot-data-ldap-test under Apache License, Version 2.0
   spring-boot-data-redis under Apache License, Version 2.0
-  spring-boot-http-client under Apache License, Version 2.0
   spring-boot-http-converter under Apache License, Version 2.0
   spring-boot-ldap under Apache License, Version 2.0
   spring-boot-netty under Apache License, Version 2.0
   spring-boot-persistence under Apache License, Version 2.0
   spring-boot-properties-migrator under Apache License, Version 2.0
-  spring-boot-restclient under Apache License, Version 2.0
   spring-boot-starter under Apache License, Version 2.0
   spring-boot-starter-data-ldap under Apache License, Version 2.0
   spring-boot-starter-data-ldap-test under Apache License, Version 2.0
@@ -251,9 +231,7 @@ This project includes:
   spring-boot-test-autoconfigure under Apache License, Version 2.0
   spring-boot-transaction under Apache License, Version 2.0
   spring-boot-validation under Apache License, Version 2.0
-  spring-cloud-contract-wiremock under Apache License, Version 2.0
   spring-cloud-starter under Apache License, Version 2.0
-  spring-cloud-test-support under Apache License, Version 2.0
   spring-ldap-core under Apache License, Version 2.0
   spring-security-crypto under Apache License, Version 2.0
   Testcontainers :: JUnit Jupiter Extension under MIT

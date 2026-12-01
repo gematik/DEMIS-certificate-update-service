@@ -1,6 +1,15 @@
 <div style="text-align:right"><img src="https://raw.githubusercontent.com/gematik/gematik.github.io/master/Gematik_Logo_Flag_With_Background.png" width="250" height="47" alt="gematik GmbH Logo"/> <br/> </div> <br/>
 
 # Release Notes
+## Release 1.11.0
+- removed FEATURE_FLAG_KEYCLOAK_CUS_CLIENT
+- Updated minor/patch versions of dependencies
+- updated spring-parent to 4.1.19
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+
+## Release 1.10.2
+- Updated minor/patch versions of dependencies
+
 ## Release 1.10.1
 - fixed handling of falsy custom environment variables (false, 0) in helm chart
 - dependency updates
